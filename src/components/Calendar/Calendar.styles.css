@@ -1,0 +1,33 @@
+/* Cor principal do Teams e botões */
+:root {
+  --teams-purple: #5b5fc7;
+  --teams-hover: #4e52b1;
+}
+
+.fc { /* Container geral do calendário */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Estilo dos botões do topo */
+.fc .fc-button-primary {
+  background-color: var(--teams-purple);
+  border-color: var(--teams-purple);
+  text-transform: capitalize;
+}
+
+.fc .fc-button-primary:hover {
+  background-color: var(--teams-hover);
+}
+
+/* Estilo do evento dentro da grade */
+.fc-v-event {
+  background-color: var(--teams-purple) !important;
+  border: 1px solid rgba(255,255,255,0.3) !important;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+/* Linha de tempo (hora atual) */
+.fc .fc-timegrid-now-indicator-line {
+  border-color: #c4314b; /* Vermelho do Teams */
+}
